@@ -1,8 +1,14 @@
 # RugBuster MCP
 
+[![rugbusteraipatrol/rugbuster-mcp MCP server](https://glama.ai/mcp/servers/rugbusteraipatrol/rugbuster-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rugbusteraipatrol/rugbuster-mcp)
+
 RugBuster MCP is a free, read-only server that checks Solana tokens for signs of a rug pull. It calls the RugBuster Solana API and returns the API's verdict, risk score, and on-chain findings in a format MCP clients can use. It uses stateless Streamable HTTP with JSON responses and requires no authentication.
 
 Public endpoint: `https://mcp.rugbuster.io/mcp` (free, no sign-in, rate-limited).
+
+## Try it on Glama
+
+RugBuster is listed on [Glama](https://glama.ai/mcp/servers/rugbusteraipatrol/rugbuster-mcp). There you can browse the server's tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your own client.
 
 ## Connect an MCP client
 
